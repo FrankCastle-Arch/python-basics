@@ -80,7 +80,6 @@ show("invert orange", invert(orange))
 show("invert teal", invert(teal))
 
 
-
 # dim orange [127, 82, 0]
 # dim teal [0, 64, 64]
 # lighten orange [255, 210, 127]
@@ -105,3 +104,18 @@ inverted = list(map(lambda c: 255 - c, orange))
 print(inverted)  # [0, 90, 255]
 
 
+def mute(color):
+    muted = []
+    for channel in color:
+        muted.append(round(channel + 128) / 2))
+    return muted
+
+
+orange [255, 165, 0]
+teal [0, 128, 128]
+gold [255, 215, 0]
+
+
+print(mute(orange))
+print(mute(teal))   
+print(mute(gold))
