@@ -18,7 +18,7 @@ else:
 
 
 def brightness(r, g, b):
-    """Return the three channels added together."""
+    
     return r + g + b
 
 
